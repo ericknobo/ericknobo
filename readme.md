@@ -11,7 +11,7 @@
 Desde cedo estive em contato com computadores, mas só agora iniciei minha jornada como programador ao entrar na **Ciência da Computação**.  
 Ainda não tenho experiência em programação, mas encaro isso como o **início da campanha**: cada exercício, curso e projeto é mais XP para subir de nível.  
 Meu objetivo é conquistar minha primeira oportunidade em TI, aplicar os conhecimentos adquiridos e desbloquear novas habilidades profissionais.  
-Aqui no GitHub, vou registrar minha evolução com transparência — dos **projetos mais simples** até os **boss levels** da programação.  
+Aqui no GitHub, vou registrar minha evolução com transparência dos **projetos mais simples** até os **boss levels** da programação.  
 
 ---
 
